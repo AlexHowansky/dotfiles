@@ -149,6 +149,10 @@ function unpack() {
     rm -f ${1} ${1}.asc ${1}.sig
 }
 
+function x() {
+    grep -q 'microsoft-standard-WSL2' /proc/version && explorer.exe "$(wslpath -w "$(realpath "${1:-.}")")"
+}
+
 umask 077
 set -o vi
 
