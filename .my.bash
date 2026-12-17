@@ -1,3 +1,7 @@
+function ca() {
+    composer audit
+}
+
 function cb() {
     composer bump
 }
